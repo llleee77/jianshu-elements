@@ -1,0 +1,87 @@
+/* ============================================================
+   推荐作者列表样式 list.css（典型部分三：列表）
+   学号：24001011008  姓名：万超然
+   布局方式：flex（每行：头像 + 文字信息 + 关注按钮）
+   ============================================================ */
+
+/* 列表头：高 44px，flex 两端对齐 */
+.wan_list_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 44px;
+  padding: 0 15px;
+  background: #fff;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.wan_list_title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* 换一换：13px 灰字 + 刷新图标 */
+.wan_change {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #999;
+}
+
+.wan_change_icon {
+  width: 13px;
+  height: 13px;
+  margin-right: 4px;
+}
+
+/* 作者行：flex 水平布局，上下内边距 12px，底部分隔线 */
+.wan_author_item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background: #fff;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+/* 头像：40px 圆形 */
+.wan_avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* 文字信息区：flex:1 占据剩余宽度 */
+.wan_author_info {
+  flex: 1;
+  min-width: 0;
+  margin: 0 10px;
+}
+
+.wan_author_name {
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 一句话签名：单行溢出省略号 */
+.wan_author_desc {
+  margin-top: 2px;
+  font-size: 13px;
+  color: #999;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* 关注按钮：绿色描边胶囊 */
+.wan_follow_btn {
+  flex-shrink: 0;
+  padding: 4px 12px;
+  font-size: 13px;
+  color: #42c02e;
+  border: 1px solid #42c02e;
+  border-radius: 3px;
+  background: #fff;
+}

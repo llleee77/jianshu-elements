@@ -1,0 +1,96 @@
+/* ============================================================
+   预习基础元素样式 preview.css
+   （预习任务：一左一右、上图下文 两个基础网页元素）
+   学号：24001011008  姓名：万超然
+   布局方式：grid（一左一右）、flex（上图下文）
+   ============================================================ */
+
+/* 预习页说明标题 */
+.wan_demo_title {
+  padding: 14px 15px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.wan_demo_tip {
+  padding: 10px 15px;
+  font-size: 12px;
+  color: #999;
+  background: #fff;
+}
+
+/* ---------- 预习一：一左一右（grid 两等分列） ---------- */
+.wan_lr_wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 15px;
+  background: #fff;
+}
+
+.wan_lr_left,
+.wan_lr_right {
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.wan_lr_left {
+  background: #ea6f5a;
+}
+
+.wan_lr_right {
+  background: #42c02e;
+}
+
+.wan_lr_name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.wan_lr_desc {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* ---------- 预习二：上图下文（flex 纵向卡片） ---------- */
+.wan_vcard {
+  display: flex;
+  flex-direction: column;
+  margin: 15px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.wan_vcard_img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.wan_vcard_text {
+  padding: 12px 15px;
+}
+
+.wan_vcard_title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.wan_vcard_desc {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #999;
+}

@@ -1,0 +1,98 @@
+/* ============================================================
+   导航栏样式 navigation.css（典型部分一：导航 / Tab）
+   学号：24001011008  姓名：万超然
+   布局方式：flex
+   ============================================================ */
+
+/* 顶栏：高 56px，白色背景，底部 1px 分隔线，flex 左右布局 */
+.wan_topbar {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 15px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Logo：简书，品牌红 */
+.wan_logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ea6f5a;
+  margin-right: 12px;
+}
+
+/* 搜索框：flex:1 占据剩余宽度，高 30px，圆角胶囊，灰色底 */
+.wan_search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 10px;
+  background: #f5f5f5;
+  border-radius: 15px;
+}
+
+.wan_search_icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.wan_search_text {
+  font-size: 13px;
+  color: #999;
+}
+
+/* 写文章图标按钮：28px 圆形热区，红色铅笔图标 */
+.wan_write_btn {
+  width: 28px;
+  height: 28px;
+  margin-left: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wan_write_icon {
+  width: 22px;
+  height: 22px;
+}
+
+/* Tab 行：高 40px，flex 水平排列，间距 30px */
+.wan_tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.wan_tab {
+  font-size: 16px;
+  color: #333;
+  margin: 0 15px;
+  line-height: 40px;
+}
+
+/* 当前选中 Tab：品牌红 + 2px 短下划线 */
+.wan_tab_active {
+  color: #ea6f5a;
+  font-weight: 600;
+  position: relative;
+}
+
+.wan_tab_active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  border-radius: 1px;
+  background: #ea6f5a;
+}

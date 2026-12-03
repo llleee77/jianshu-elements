@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 170" width="345" height="170">
+  <!-- 封面图 2：Flex 布局主题（本地素材：24001011008 万超然） -->
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42C02E"/>
+      <stop offset="1" stop-color="#2E9BD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="345" height="170" fill="url(#bg2)"/>
+  <circle cx="42" cy="34" r="52" fill="#FFFFFF" opacity="0.10"/>
+  <circle cx="318" cy="140" r="40" fill="#FFFFFF" opacity="0.12"/>
+  <rect x="52" y="62" width="66" height="46" rx="6" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="140" y="62" width="66" height="46" rx="6" fill="#FFFFFF" opacity="0.72"/>
+  <rect x="228" y="62" width="66" height="46" rx="6" fill="#FFFFFF" opacity="0.52"/>
+  <rect x="52" y="118" width="242" height="8" rx="4" fill="#FFFFFF" opacity="0.45"/>
+  <text x="185" y="45" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF">display: flex</text>
+</svg>

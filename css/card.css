@@ -1,0 +1,75 @@
+/* ============================================================
+   上图下文文章卡片样式 card.css（典型部分二：上图下文）
+   学号：24001011008  姓名：万超然
+   布局方式：flex（卡片纵向 flex 列，meta 行 flex 行）
+   ============================================================ */
+
+/* 文章卡片：白色卡片，内边距 15px，卡片间距 8px（灰底衬托） */
+.wan_card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 8px;
+}
+
+/* 封面图：宽 345px（375 - 2×15），高 170px，圆角 4px */
+.wan_cover {
+  width: 100%;
+  height: 170px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* 文章标题：18px 加粗，上边距 12px */
+.wan_card_title {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* 摘要：14px 灰色，最多两行，超出显示省略号 */
+.wan_card_abstract {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #999;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* meta 行：12px 灰字，flex 两端对齐 */
+.wan_card_meta {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.wan_meta_author {
+  margin-right: 12px;
+}
+
+/* 单个数据项：图标 + 数字，flex 行 */
+.wan_meta_item {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.wan_meta_icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 3px;
+}
+
+/* 收藏项推到最右侧 */
+.wan_meta_last {
+  margin-left: auto;
+  margin-right: 0;
+}

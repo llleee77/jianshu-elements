@@ -1,0 +1,62 @@
+/* ============================================================
+   全局样式表 global.css
+   课程：高级网页设计I    实验：网页元素设计（简书选题）
+   学号：24001011008      姓名：万超然
+   说明：本文件为全局公共 CSS（标签重置 + 公共布局类）。
+         布局全部使用 flex / grid，未使用 float 与表格布局；
+         选择器以 class（wan_ 前缀）为主，未使用 id 选择器。
+   ============================================================ */
+
+/* ---------- 1. 标签选择器：全局基础重置 ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  background: #f5f5f5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  border: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+  border: 0;
+  outline: none;
+  background: none;
+}
+
+/* ---------- 2. 公共布局类：页面容器 ---------- */
+/* 手机页面容器：小视口铺满，大视口居中（多视口兼容） */
+.wan_page {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* 灰色底页面容器（卡片列表页使用） */
+.wan_page_gray {
+  background: #f5f5f5;
+}

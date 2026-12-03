@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  页面：典型部分一 · 导航栏（简书选题）
+  课程：高级网页设计I  实验：网页元素设计
+  学号：24001011008  姓名：万超然
+  说明：仅 HTML + CSS 静态还原显示效果，不含任何交互与 JavaScript
+============================================================ -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24001011008 万超然 - 网页元素设计：导航栏（简书）</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/navigation.css">
+</head>
+<body>
+  <div class="wan_page">
+    <!-- 顶栏：logo + 搜索框 + 写文章按钮 -->
+    <header class="wan_topbar">
+      <h1 class="wan_logo">简书</h1>
+      <div class="wan_search">
+        <svg class="wan_search_icon" viewBox="0 0 16 16" fill="none" stroke="#999" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="7" cy="7" r="4.5"></circle>
+          <path d="M10.5 10.5 L14 14"></path>
+        </svg>
+        <span class="wan_search_text">搜索文章、专题、作者</span>
+      </div>
+      <button class="wan_write_btn" type="button" aria-label="写文章">
+        <svg class="wan_write_icon" viewBox="0 0 24 24" fill="none" stroke="#EA6F5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 20 L5.5 15 L16 4.5 A1.9 1.9 0 0 1 18.7 4.5 L19.5 5.3 A1.9 1.9 0 0 1 19.5 8 L9 18.5 Z"></path>
+          <path d="M4 20 L8 19"></path>
+        </svg>
+      </button>
+    </header>
+    <!-- Tab 行：关注 / 推荐 / 热榜 -->
+    <nav class="wan_tabs">
+      <a class="wan_tab" href="#">关注</a>
+      <a class="wan_tab wan_tab_active" href="#">推荐</a>
+      <a class="wan_tab" href="#">热榜</a>
+    </nav>
+  </div>
+</body>
+</html>

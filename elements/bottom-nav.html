@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  页面：下导航（底部导航栏）· 简书选题 · 图像解决方案（真机 1:1 还原版）
+  课程：高级网页设计I  学号：24001011008  姓名：万超然
+  说明：下导航 5 个图标（首页/关注/优选/消息/我的）来自 iconfont，
+        以 SVG 方式 1:1 还原（24×24）；右下角"写文章"悬浮按钮图标
+        采用 base64（data URI）方案；顶部导航与频道行同屏还原；
+        类名均为 wan_ 前缀（姓名缩写），未使用 id 选择器，布局 flex。
+============================================================ -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24001011008 万超然 - 图像解决方案：下导航（简书真机还原）</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/bottom-nav.css">
+</head>
+<body>
+  <div class="wan_page wan_layout">
+    <!-- 顶部搜索栏 -->
+    <div class="wan_searchbar">
+      <svg class="wan_searchbar_icon" viewBox="0 0 16 16" fill="none" stroke="#9a9a9a" stroke-width="1.6" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 L14 14"></path></svg>
+      <span class="wan_searchbar_text">搜索感兴趣的内容</span>
+    </div>
+    <!-- 顶部导航：活动 推荐 专题 小岛 简书FM -->
+    <nav class="wan_navtop">
+      <span class="wan_navtop_item">活动</span>
+      <span class="wan_navtop_item wan_navtop_active">推荐</span>
+      <span class="wan_navtop_item">专题</span>
+      <span class="wan_navtop_item">小岛</span>
+      <span class="wan_navtop_item">简书FM</span>
+    </nav>
+    <!-- 频道筛选行 -->
+    <div class="wan_channel">
+      <span class="wan_channel_item wan_channel_active">综合</span>
+      <span class="wan_channel_item">最新</span>
+      <span class="wan_channel_item">读书</span>
+      <svg class="wan_channel_filter" viewBox="0 0 16 16" fill="none" stroke="#666" stroke-width="1.5" stroke-linecap="round"><path d="M2.5 4 H13.5"></path><path d="M2.5 8 H13.5"></path><path d="M2.5 12 H13.5"></path><circle cx="6" cy="4" r="1.4" fill="#fff"></circle><circle cx="10.5" cy="8" r="1.4" fill="#fff"></circle><circle cx="5" cy="12" r="1.4" fill="#fff"></circle></svg>
+    </div>
+    <!-- 信息流（按真机截屏还原） -->
+    <main class="wan_main">
+      <article class="wan_article">
+        <h2 class="wan_article_title">探索勾股数组</h2>
+        <p class="wan_article_abstract">在经历完整的勾股定理建构历程，也就是从猜想到证明的这一程后，我们开始有了新的探索。我们都知道，勾股定理是：在一个直角三角形中，两只角边的平方和…</p>
+        <div class="wan_article_meta">
+          <svg class="wan_meta_diamond" viewBox="0 0 16 16" fill="#ea6f5a"><path d="M3 6 L8 2 H11 L13 6 L8 14 Z"></path></svg>
+          <span class="wan_meta_diamond_num">3.954</span>
+          <span>昊哲</span>
+          <span>3.7k 阅读</span>
+          <span>3 评论</span>
+          <span>13 赞</span>
+        </div>
+      </article>
+      <article class="wan_article">
+        <h2 class="wan_article_title">视功能训练有用吗？我家孩子的无锡训练记录</h2>
+        <p class="wan_article_abstract">先说一下背景：我家孩子三年级，近视一年半。去年最让我头疼的不是度数本身，而是他写作业时总说眼睛累、有时读题串行，明明看得清却经常跳漏字。当时…</p>
+        <div class="wan_article_meta">
+          <span>伽视达眼健康守卫</span>
+          <span>17 阅读</span>
+          <span>0 评论</span>
+          <span>1 赞</span>
+        </div>
+      </article>
+      <article class="wan_article">
+        <h2 class="wan_article_title">你的本命英雄在这里！上百位英雄，总有…</h2>
+        <p class="wan_article_abstract">你的本命英雄在这里！上百位英雄，总有一位适合你：王者荣耀全新版本上线，赛季福利限时领取，登录即领英雄体验卡…</p>
+        <div class="wan_article_meta">
+          <span>王者荣耀 | 12.1.1.1</span>
+        </div>
+      </article>
+    </main>
+    <!-- 写文章悬浮按钮（base64 图标方案） -->
+    <div class="wan_fab">
+      <img class="wan_fab_img" alt="写文章" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMCBMNS41IDE1IEwxNiA0LjUgQTEuOSAxLjkgMCAwIDEgMTguNyA0LjUgTDE5LjUgNS4zIEExLjkgMS45IDAgMCAxIDE5LjUgOCBMOSAxOC41IFoiLz48cGF0aCBkPSJNNCAyMCBMOCAxOSIvPjwvc3ZnPg==">
+    </div>
+    <!-- 下导航：5 个 iconfont 图标（SVG 1:1 还原，24×24） -->
+    <nav class="wan_tabbar">
+      <a class="wan_tabbar_item wan_tabbar_active" href="#">
+        <svg class="wan_tabbar_icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8 L21 10 V20.2 A1.8 1.8 0 0 1 19.2 22 H4.8 A1.8 1.8 0 0 1 3 20.2 V10 Z"></path><circle cx="12" cy="14.6" r="2.3" fill="#fff"></circle></svg>
+        <span>首页</span>
+      </a>
+      <a class="wan_tabbar_item" href="#">
+        <svg class="wan_tabbar_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 H18 V21 L12 15.8 L6 21 Z"></path></svg>
+        <span>关注</span>
+      </a>
+      <a class="wan_tabbar_item" href="#">
+        <span class="wan_tabbar_new">NEW</span>
+        <svg class="wan_tabbar_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="1.5"></rect><path d="M3 7 H21 V10 H3 Z"></path><path d="M12 7 V20"></path></svg>
+        <span>优选</span>
+      </a>
+      <a class="wan_tabbar_item" href="#">
+        <svg class="wan_tabbar_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 C 17 3.5 20.5 6.8 20.5 11 C 20.5 15.2 17 18.5 12 18.5 C 10.8 18.5 9.7 18.3 8.7 17.9 L4.5 19 L5.8 15.5 C 4.7 14.2 3.5 12.7 3.5 11 C 3.5 6.8 7 3.5 12 3.5 Z"></path></svg>
+        <span>消息</span>
+      </a>
+      <a class="wan_tabbar_item" href="#">
+        <svg class="wan_tabbar_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"></circle><path d="M4.5 20 C 6 15.8, 9 14.2, 12 14.2 C 15 14.2, 18 15.8, 19.5 20"></path></svg>
+        <span>我的</span>
+      </a>
+    </nav>
+  </div>
+</body>
+</html>
